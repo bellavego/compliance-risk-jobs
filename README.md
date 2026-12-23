@@ -1,6 +1,6 @@
 # Compliance, Privacy and Risk Jobs
 
-**195 open roles at 98 employers** · updated December 22, 2026
+**195 open roles at 98 employers** · updated December 23, 2026
 
 Compliance, AML, KYC, privacy and regulatory roles at banks, asset managers and law firms. Many are open to new grads without a JD.
 
