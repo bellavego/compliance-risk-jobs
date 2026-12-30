@@ -1,24 +1,40 @@
 # Compliance, Privacy and Risk Jobs
 
+**[How much do compliance analysts make?](https://www.bellavego.com/answers/compliance-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.answer)** A typical posted range is $90K to $118K a year.
+
 Compliance, AML, KYC, privacy and regulatory roles at banks, asset managers and law firms. Many are open to new grads without a JD.
 
-**How to open a role**
+**204 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 10 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (10)](#new-in-the-last-3-days-10)
 
-**220 open postings from 117 employers on our board** (213 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.search)
+**Closing in the next 14 days (1 job)**
 
-**Employers with the most open roles:** Morgan Stanley (13), Bank of America (8), MUFG (6), KeyBanc Capital Markets (5), PayPal (5), Truist Securities (5). 120 postings state pay and 3 state a closing date.
+- **Dec 29** · [Managing Director, Chief Compliance Officer, TOCA](https://www.bellavego.com/jobs/bmo-capital-markets-managing-director-chief-compliance-officer-toca-4c46d15?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-closing) · BMO Capital Markets · Chicago, IL
+- [More closing dates](#more-closing-dates)
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (10)](#new-in-the-last-3-days-10)
+**Newest free jobs**
 
-## Closing soonest
+- [Compliance Manager](https://www.bellavego.com/jobs/greystar-compliance-manager-31be61f?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · Greystar · Remote +3 · posted Dec 25
+- [Life & Annuity Compliance Director](https://www.bellavego.com/jobs/national-life-group-life-annuity-compliance-director-2a0d491?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · National Life Group · Addison, TX +1 · posted Dec 25
+- [Associate General Counsel - Global Ethics and Compliance Program](https://www.bellavego.com/jobs/nasdaq-associate-general-counsel-global-ethics-and-compliance-program-5f9a619?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · Nasdaq · Philadelphia, PA +1 · posted Dec 24
+- [Operations Analyst, AML](https://www.bellavego.com/jobs/sei-operations-analyst-aml-f53e593?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · SEI · Oaks, PA · posted Dec 24
+- [Sanctions Lead - Global Financial Crimes Compliance - Vice President](https://www.bellavego.com/jobs/jpmorgan-chase-sanctions-lead-global-financial-crimes-compliance-vice-president-35bcf1d?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · JPMorgan Chase · Newark, DE · posted Dec 24
+
+**Members can open 10 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-new) or [the titles below](#new-in-the-last-3-days-10). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+
+**221 open postings from 118 employers on our board** (214 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan Stanley (13), Bank of America (8), MUFG (6), KeyBanc Capital Markets (5), PayPal (5), Truist Securities (5). 121 postings state pay and 3 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/compliance-risk-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Dec 29 | BMO Capital Markets | [Managing Director, Chief Compliance Officer, TOCA](https://www.bellavego.com/jobs/bmo-capital-markets-managing-director-chief-compliance-officer-toca-4c46d15?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.closing) |
 | Feb 25 | BMO Capital Markets | [Lead, US AML Advisory and Emerging Risks](https://www.bellavego.com/jobs/bmo-capital-markets-lead-us-aml-advisory-and-emerging-risks-cf75e61?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.closing) |
 | Feb 28 | MFS Investment Management | [Compliance Specialist](https://www.bellavego.com/jobs/mfs-investment-management-compliance-specialist-e004f93?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.closing) |
 
@@ -141,6 +157,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Greystar](https://www.bellavego.com/firms/greystar?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.firm) | [Resident Insurance Compliance Associate](https://www.bellavego.com/jobs/greystar-resident-insurance-compliance-associate-0c56b0e?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | Remote | 1+ yr | $63K-$76K | Dec 15 | [Apply](https://www.bellavego.com/jobs/greystar-resident-insurance-compliance-associate-0c56b0e?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
 | [Prologis](https://www.bellavego.com/firms/prologis?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.firm) | [Energy Asset Compliance Manager](https://www.bellavego.com/jobs/prologis-energy-asset-compliance-manager-a47fd12?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | New York, NY +4 | 5+ yrs | $150K-$190K | Dec 15 | [Apply](https://www.bellavego.com/jobs/prologis-energy-asset-compliance-manager-a47fd12?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
 | PwC | [AML and Sanctions - Fenergo Product Consultant - Manager](https://www.bellavego.com/jobs/pwc-aml-and-sanctions-fenergo-product-consultant-manager-b9edfcd?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | New York, NY +13 | 4+ yrs | $99K-$232K | Dec 15 | [Apply](https://www.bellavego.com/jobs/pwc-aml-and-sanctions-fenergo-product-consultant-manager-b9edfcd?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
+| Zscaler | [Security Compliance Specialist](https://www.bellavego.com/jobs/zscaler-security-compliance-specialist-5ca3e89?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | Remote | 5+ yrs | $118K-$148K | Dec 14 | [Apply](https://www.bellavego.com/jobs/zscaler-security-compliance-specialist-5ca3e89?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
 | Crowe | [Financial Crime Technology and Consulting Manager](https://www.bellavego.com/jobs/crowe-financial-crime-technology-and-consulting-manager-a71f606?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | Chicago, IL | 5+ yrs | $103K-$210K | Dec 14 | [Apply](https://www.bellavego.com/jobs/crowe-financial-crime-technology-and-consulting-manager-a71f606?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
 | [RSM US](https://www.bellavego.com/firms/rsm-us?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.firm) | [Manager - Global Banks Risk Consulting (AML Reg Compliance)](https://www.bellavego.com/jobs/rsm-us-manager-global-banks-risk-consulting-aml-reg-compliance-e4ba99e?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | New York, NY | 5+ yrs (est.) | $95K-$192K | Dec 14 | [Apply](https://www.bellavego.com/jobs/rsm-us-manager-global-banks-risk-consulting-aml-reg-compliance-e4ba99e?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.firm) | [Process Improvement Associate II - Core Functions Sanctions](https://www.bellavego.com/jobs/jpmorgan-chase-process-improvement-associate-ii-core-functions-sanctions-13c47a0?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.role) | Newark, DE | 2+ yrs (est.) |  | Dec 14 | [Apply](https://www.bellavego.com/jobs/jpmorgan-chase-process-improvement-associate-ii-core-functions-sanctions-13c47a0?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.apply) |
