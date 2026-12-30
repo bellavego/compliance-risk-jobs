@@ -4,7 +4,7 @@
 
 Compliance, AML, KYC, privacy and regulatory roles at banks, asset managers and law firms. Many are open to new grads without a JD.
 
-**202 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-search).
+**202 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-search).
 
 Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (13)](#new-in-the-last-3-days-13)
 
