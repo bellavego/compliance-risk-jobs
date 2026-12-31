@@ -1,41 +1,37 @@
 # Compliance, Privacy and Risk Jobs
 
-**[How much do compliance analysts make?](https://www.bellavego.com/answers/compliance-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.answer)** A typical posted range is $90K to $118K a year.
+Compliance, AML, KYC, privacy and regulatory roles at banks, asset managers and law firms.
 
-Compliance, AML, KYC, privacy and regulatory roles at banks, asset managers and law firms. Many are open to new grads without a JD.
+**211 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-search).
 
-**211 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-search).
-
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (4)](#new-in-the-last-3-days-4)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
 
 **Newest free jobs**
 
-- [Finance & Business Compliance Analyst I](https://www.bellavego.com/jobs/state-of-north-carolina-finance-business-compliance-analyst-i-34fd4ee?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · State of North Carolina · Wake County, NC · posted Dec 28
-- [Associate; Global Financial Crimes Specialist](https://www.bellavego.com/jobs/bank-of-america-associate-global-financial-crimes-specialist-1b06165?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · Bank of America · New York, NY · posted Dec 28
-- [Financial Crimes Reporting & Intelligence Analyst](https://www.bellavego.com/jobs/keybanc-capital-markets-financial-crimes-reporting-intelligence-analyst-d61c99c?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · KeyBanc Capital Markets · Amherst, NY +1 · posted Dec 28
+- [Finance & Business Compliance Analyst I](https://www.bellavego.com/jobs/state-of-north-carolina-finance-business-compliance-analyst-i-34fd4ee?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · State of North Carolina · Wake County, NC · $43K-$69K a year · posted Dec 28
+- [Associate; Global Financial Crimes Specialist](https://www.bellavego.com/jobs/bank-of-america-associate-global-financial-crimes-specialist-1b06165?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · Bank of America · New York, NY · $175K-$180K a year · posted Dec 28
+- [Financial Crimes Reporting & Intelligence Analyst](https://www.bellavego.com/jobs/keybanc-capital-markets-financial-crimes-reporting-intelligence-analyst-d61c99c?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · KeyBanc Capital Markets · Amherst, NY +1 · $69K-$105K a year · posted Dec 28
 - [Compliance Director, Sales & Client Engagement](https://www.bellavego.com/jobs/vanguard-compliance-director-sales-client-engagement-feb44ae?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · Vanguard · Malvern, PA +2 · posted Dec 28
-- [AML Sanctions Advisor Sr](https://www.bellavego.com/jobs/pnc-aml-sanctions-advisor-sr-25991b4?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · PNC · Washington, DC +2 · posted Dec 28
+- [AML Sanctions Advisor Sr](https://www.bellavego.com/jobs/pnc-aml-sanctions-advisor-sr-25991b4?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-free) · PNC · Washington, DC +2 · $112K-$250K a year · posted Dec 28
 
-**A free account opens 4 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-new) or [the titles below](#new-in-the-last-3-days-4). Sign in with Google, no card.
+**Closing in the next 60 days (2 jobs)**
+
+- **Feb 25** · [Lead, US AML Advisory and Emerging Risks](https://www.bellavego.com/jobs/bmo-capital-markets-lead-us-aml-advisory-and-emerging-risks-cf75e61?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-closing) · BMO Capital Markets · Chicago, IL · $75K-$160K a year
+- **Feb 28** · [Compliance Specialist](https://www.bellavego.com/jobs/mfs-investment-management-compliance-specialist-e004f93?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.top-closing) · MFS Investment Management · Boston, MA · $56K-$81K a year
+
+Jump to: [New in the last 3 days (4)](#new-in-the-last-3-days-4)
 
 **Closest lists:** [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+
+Many are open to new grads without a JD.
+
+**[How much do compliance analysts make?](https://www.bellavego.com/answers/compliance-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.answer)** A typical posted range is $90K to $118K a year.
 
 **222 open postings from 119 employers on our board** (215 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Morgan Stanley (13), Bank of America (11), KeyBanc Capital Markets (6), MUFG (6), PayPal (5), Truist Securities (5). 126 postings state pay and 2 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/compliance-risk-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
-
-## Closing soonest
-
-| Closes | Employer | Roles |
-|---|---|---|
-| Feb 25 | BMO Capital Markets | [Lead, US AML Advisory and Emerging Risks](https://www.bellavego.com/jobs/bmo-capital-markets-lead-us-aml-advisory-and-emerging-risks-cf75e61?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.closing) |
-| Feb 28 | MFS Investment Management | [Compliance Specialist](https://www.bellavego.com/jobs/mfs-investment-management-compliance-specialist-e004f93?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.closing) |
-
-Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.deadlines).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/compliance-risk-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Open now
 
@@ -295,4 +291,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/compliance-risk-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/compliance-risk-jobs/issues/new).
