@@ -21,7 +21,7 @@ Compliance, AML, KYC, privacy and regulatory roles at banks, asset managers and 
 
 Jump to: [New in the last 3 days (4)](#new-in-the-last-3-days-4)
 
-**Closest lists:** [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+**Closest lists:** [In-House Legal and General Counsel Jobs](https://github.com/bellavego/in-house-legal-jobs) · [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
 Many are open to new grads without a JD.
 
