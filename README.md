@@ -27,12 +27,6 @@ Many are open to new grads without a JD.
 
 **[How much do compliance analysts make?](https://www.bellavego.com/answers/compliance-analyst-salary?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.answer)** A typical posted range is $90K to $118K a year.
 
-**222 open postings from 119 employers on our board** (215 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan Stanley (13), Bank of America (11), KeyBanc Capital Markets (6), MUFG (6), PayPal (5), Truist Securities (5). 126 postings state pay and 2 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/compliance-risk-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## Open now
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -259,6 +253,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Senior Data Analyst - Global Payment Operations Sanctions Filter Support | Scranton, PA +2 | 3+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=cdb7585&utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.locked-trial) |
 | AML Financial Crimes Associate | Chicago, IL | 2+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=120fa4a&utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.locked-trial) |
 | Regulatory Compliance Principal | Southfield, MI +2 | 10+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/compliance-privacy?utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=1e798e8&utm_source=github&utm_medium=list&utm_campaign=compliance-risk-jobs&utm_content=compliance-risk-jobs.locked-trial) |
+
+## This list in numbers
+
+**222 open postings from 119 employers on our board** (215 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan Stanley (13), Bank of America (11), KeyBanc Capital Markets (6), MUFG (6), PayPal (5), Truist Securities (5). 126 postings state pay and 2 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/compliance-risk-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
